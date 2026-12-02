@@ -58,7 +58,7 @@ Nerisal Kaval (CrowdCare) is a modular, AI-powered crowd risk monitoring system 
    python run.py --sourceA 0 --sourceB 0
    ```
 
-4. **Access the Command Center**:
+4. **Access Command Center**:
    Open your browser and navigate to: [http://localhost:8000/](http://localhost:8000/)
 
 ## � Dashboard Gallery
